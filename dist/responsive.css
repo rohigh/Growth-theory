@@ -1,3 +1,7 @@
+#__framer-badge-container {
+  display: none !important;
+}
+
 @media (max-width: 809.98px) {
   #hero .framer-vm6iey {
     width: calc(100vw - 32px) !important;
