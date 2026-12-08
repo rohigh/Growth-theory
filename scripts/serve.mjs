@@ -11,8 +11,10 @@ const server = http.createServer((req,res) => {
   catch { res.writeHead(400).end(); return; }
   let file = path.resolve(root,'.'+pathname);
   if (file !== path.resolve(root) && !file.startsWith(root)) { res.writeHead(403).end(); return; }
-  if (pathname === '/' || pathname === '/404') file = path.join(root,'index.html');
-  if (!fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404).end('Not found'); return; }
+  if (pathname === '/index.html') { res.writeHead(308, {Location:'/'+new URL(req.url,'http://localhost').search}).end(); return; }
+  if (pathname === '/') file = path.join(root,'index.html');
+  if (pathname === '/privacy') file = path.join(root,'privacy.html');
+  if (!fs.existsSync(file) || !fs.statSync(file).isFile() || pathname === '/404.html') { res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'}).end(fs.readFileSync(path.join(root,'404.html'))); return; }
   const size = fs.statSync(file).size;
   const headers = {'Content-Type':types[path.extname(file)] || 'application/octet-stream','Accept-Ranges':'bytes','Cache-Control':'no-cache'};
   const range = req.headers.range?.match(/^bytes=(\d+)-(\d*)$/);

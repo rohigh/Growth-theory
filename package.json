@@ -6,6 +6,6 @@
   "scripts": {
     "dev": "node scripts/serve.mjs",
     "preview": "node scripts/serve.mjs",
-    "build": "node scripts/verify.mjs"
+    "build": "node scripts/prepare-launch.mjs && node scripts/verify.mjs && node scripts/check-launch.mjs"
   }
 }

@@ -4,7 +4,10 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "installCommand": "",
-  "rewrites": [
-    { "source": "/404", "destination": "/index.html" }
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/:path*", "has": [{ "type": "host", "value": "www.growththeory.co.in" }], "destination": "https://growththeory.co.in/:path*", "permanent": true },
+    { "source": "/index.html", "destination": "/", "permanent": true }
   ]
 }

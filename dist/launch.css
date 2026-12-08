@@ -1,0 +1,11 @@
+/* Direct email/phone contact replaces the unconnected template forms. */
+form[data-framer-form], .framer-w7mhd2 { display: none !important; }
+.launch-contact { background: #1d322d; color: #fffef5; padding: 64px max(24px, calc((100vw - 1100px)/2)); font-family: Arial,sans-serif; line-height: 1.7; }
+.launch-contact h2 { font-size: clamp(28px,5vw,48px); line-height: 1.15; }
+.launch-contact a { color: #f6f280; overflow-wrap: anywhere; text-underline-offset: 4px; }
+.launch-page { margin:0; background:#fffef5; color:#1d322d; font:18px/1.7 Arial,sans-serif; }
+.launch-page header,.launch-page footer { padding:24px max(24px,calc((100vw - 900px)/2)); background:#1d322d; color:#fffef5; }
+.launch-page main { max-width:900px; margin:48px auto; padding:0 24px; }
+.launch-page h1 { font-size:clamp(36px,6vw,64px); line-height:1.1; }
+.launch-page a { color:inherit; text-underline-offset:4px; }
+a:focus-visible { outline:3px solid #d67b35; outline-offset:5px; }

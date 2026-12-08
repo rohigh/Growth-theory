@@ -1,0 +1,52 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "bytes": 1617927,
+    "new_metadata": true,
+    "one_h1": true
+  },
+  {
+    "path": "/privacy",
+    "status": 200,
+    "bytes": 3440
+  },
+  {
+    "path": "/robots.txt",
+    "status": 200,
+    "bytes": 105
+  },
+  {
+    "path": "/sitemap.xml",
+    "status": 200,
+    "bytes": 212,
+    "valid_xml": true
+  },
+  {
+    "path": "/assets/social-growth-theory.jpg",
+    "status": 200,
+    "bytes": 34724
+  },
+  {
+    "path": "/launch-audit-missing-page",
+    "status": 404,
+    "bytes": 1521,
+    "branded": true,
+    "noindex": true
+  },
+  {
+    "url": "https://growththeory.co.in/index.html?audit=1",
+    "status": 308,
+    "location": "/?audit=1"
+  },
+  {
+    "url": "https://www.growththeory.co.in/?audit=1",
+    "status": 308,
+    "location": "https://growththeory.co.in/?audit=1"
+  },
+  {
+    "url": "https://growththeory.co.in/privacy/",
+    "status": 308,
+    "location": "/privacy"
+  }
+]
